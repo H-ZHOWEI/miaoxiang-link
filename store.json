@@ -1,0 +1,21 @@
+{
+  "name": "喵想联动",
+  "description": "手机端 App，配套喵想奇记-家用，支持任务通知与远程下发。",
+  "version": "1.8",
+  "platforms": [
+    "mobile"
+  ],
+  "category": "效率工具",
+  "icon": "🔗",
+  "color": "#4F7CFF",
+  "tags": [
+    "联动",
+    "远程",
+    "通知"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/miaoxiang-link",
+  "asset": "MiaoXiangLink-v1.8-release.apk",
+  "fallback": {
+    "mobile": "dist/MiaoXiangLink-v1.8-release.apk"
+  }
+}
