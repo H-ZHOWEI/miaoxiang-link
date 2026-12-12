@@ -17,5 +17,6 @@
   "asset": "MiaoXiangLink-v1.8-release.apk",
   "fallback": {
     "mobile": "dist/MiaoXiangLink-v1.8-release.apk"
-  }
+  },
+  "release_date": "2026-11-20"
 }
